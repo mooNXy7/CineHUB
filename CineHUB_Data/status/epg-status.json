@@ -1,21 +1,21 @@
 {
   "schemaVersion": "1.1.0",
-  "generatedAt": "2026-12-02T02:23:41.048966Z",
+  "generatedAt": "2026-12-03T07:14:46.266009Z",
   "status": "healthy",
   "sources": [
     {
       "id": "pluto-br-xmltv",
       "priority": 5,
       "status": "healthy",
-      "lastChecked": "2026-12-02T02:23:41.048966Z",
-      "latencyMs": 708.2,
+      "lastChecked": "2026-12-03T07:14:46.266009Z",
+      "latencyMs": 851.84,
       "httpStatus": 200,
-      "bytes": 3074384,
+      "bytes": 3999976,
       "consecutiveFailures": 0,
       "cacheHit": false,
       "stats": {
         "channelsMatched": 22,
-        "programsMatched": 3465
+        "programsMatched": 4179
       },
       "error": null
     },
@@ -23,15 +23,15 @@
       "id": "brazil-tv-epg",
       "priority": 25,
       "status": "healthy",
-      "lastChecked": "2026-12-02T02:23:41.048966Z",
-      "latencyMs": 3282.28,
+      "lastChecked": "2026-12-03T07:14:46.266009Z",
+      "latencyMs": 3677.4,
       "httpStatus": 200,
-      "bytes": 17324923,
+      "bytes": 23928850,
       "consecutiveFailures": 0,
       "cacheHit": false,
       "stats": {
-        "channelsMatched": 169,
-        "programsMatched": 25187
+        "channelsMatched": 168,
+        "programsMatched": 27967
       },
       "error": null
     },
@@ -39,15 +39,15 @@
       "id": "iptv-epg-br",
       "priority": 30,
       "status": "healthy",
-      "lastChecked": "2026-12-02T02:23:41.048966Z",
-      "latencyMs": 1870.98,
+      "lastChecked": "2026-12-03T07:14:46.266009Z",
+      "latencyMs": 2315.44,
       "httpStatus": 200,
-      "bytes": 14973320,
+      "bytes": 16980684,
       "consecutiveFailures": 0,
       "cacheHit": false,
       "stats": {
         "channelsMatched": 121,
-        "programsMatched": 11070
+        "programsMatched": 11036
       },
       "error": null
     },
@@ -55,15 +55,15 @@
       "id": "open-epg-br",
       "priority": 40,
       "status": "healthy",
-      "lastChecked": "2026-12-02T02:23:41.048966Z",
-      "latencyMs": 2268.91,
+      "lastChecked": "2026-12-03T07:14:46.266009Z",
+      "latencyMs": 2313.93,
       "httpStatus": 200,
-      "bytes": 3844094,
+      "bytes": 3851915,
       "consecutiveFailures": 0,
       "cacheHit": false,
       "stats": {
         "channelsMatched": 115,
-        "programsMatched": 10300
+        "programsMatched": 9222
       },
       "error": null
     }
@@ -74,10 +74,10 @@
     "sourcesFailed": 0,
     "cacheHits": 0,
     "networkFetches": 4,
-    "channelsKnown": 3023,
-    "channelsWithPrograms": 807,
-    "channelsWithoutPrograms": 2216,
-    "programs": 41876
+    "channelsKnown": 3049,
+    "channelsWithPrograms": 801,
+    "channelsWithoutPrograms": 2248,
+    "programs": 44171
   },
   "cache": {
     "directory": "CineHUB_Data/.cache/epg",
