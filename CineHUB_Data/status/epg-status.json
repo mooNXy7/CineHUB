@@ -1,21 +1,21 @@
 {
   "schemaVersion": "1.1.0",
-  "generatedAt": "2026-12-19T05:08:38.632570Z",
+  "generatedAt": "2026-12-19T12:01:27.389123Z",
   "status": "degraded",
   "sources": [
     {
       "id": "pluto-br-xmltv",
       "priority": 5,
       "status": "healthy",
-      "lastChecked": "2026-12-19T05:08:38.632570Z",
-      "latencyMs": 535.73,
+      "lastChecked": "2026-12-19T12:01:27.389123Z",
+      "latencyMs": 358.38,
       "httpStatus": 200,
-      "bytes": 3986032,
+      "bytes": 3960067,
       "consecutiveFailures": 0,
       "cacheHit": false,
       "stats": {
         "channelsMatched": 22,
-        "programsMatched": 3932
+        "programsMatched": 3674
       },
       "error": null
     },
@@ -23,15 +23,15 @@
       "id": "brazil-tv-epg",
       "priority": 25,
       "status": "healthy",
-      "lastChecked": "2026-12-19T05:08:38.632570Z",
-      "latencyMs": 3091.89,
+      "lastChecked": "2026-12-19T12:01:27.389123Z",
+      "latencyMs": 3190.78,
       "httpStatus": 200,
       "bytes": 22296546,
       "consecutiveFailures": 0,
       "cacheHit": false,
       "stats": {
         "channelsMatched": 168,
-        "programsMatched": 27112
+        "programsMatched": 26809
       },
       "error": null
     },
@@ -39,15 +39,15 @@
       "id": "iptv-epg-br",
       "priority": 30,
       "status": "healthy",
-      "lastChecked": "2026-12-19T05:08:38.632570Z",
-      "latencyMs": 1768.0,
+      "lastChecked": "2026-12-19T12:01:27.389123Z",
+      "latencyMs": 1855.57,
       "httpStatus": 200,
-      "bytes": 15991786,
+      "bytes": 17913967,
       "consecutiveFailures": 0,
       "cacheHit": false,
       "stats": {
         "channelsMatched": 121,
-        "programsMatched": 10807
+        "programsMatched": 10900
       },
       "error": null
     },
@@ -55,10 +55,10 @@
       "id": "open-epg-br",
       "priority": 40,
       "status": "offline",
-      "lastChecked": "2026-12-19T05:08:38.632570Z",
-      "latencyMs": 500.6,
+      "lastChecked": "2026-12-19T12:01:27.389123Z",
+      "latencyMs": 437.75,
       "httpStatus": null,
-      "consecutiveFailures": 24,
+      "consecutiveFailures": 25,
       "cacheHit": false,
       "error": "HTTP Error 404: Not Found"
     }
@@ -72,7 +72,7 @@
     "channelsKnown": 3004,
     "channelsWithPrograms": 787,
     "channelsWithoutPrograms": 2217,
-    "programs": 37782
+    "programs": 36932
   },
   "cache": {
     "directory": "CineHUB_Data/.cache/epg",
